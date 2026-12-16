@@ -136,8 +136,8 @@
                 {
                     "type": "git",
                     "url": "https://github.com/RioTheDev/emojify.git",
-                    "tag": "v1.3.3",
-                    "commit": "33ab0b0a332150b02510351cbd8f628750a3cea7",
+                    "tag": "v1.5.0",
+                    "commit": "5be237aeabfff1a3b21f241b80c1ebfbd97df6a7",
                     "x-checker-data": {
                         "type": "git",
                         "tag-pattern": "^v([\\d.]+)$"
